@@ -5,7 +5,8 @@ import aiosqlite
 from aiogram import Bot
 from aiogram.types import Update
 
-from main import catalog, dp
+from database import db as catalog
+from main import dp
 
 
 class BotTest(unittest.IsolatedAsyncioTestCase):
